@@ -1,4 +1,5 @@
-УТИЛИТА GPG (https://losst.ru/shifrovanie-fajlov-i-papok-v-linux)
+https://losst.ru/shifrovanie-fajlov-i-papok-v-linux
+
 Перед тем как перейти к использованию утилиты, давайте рассмотрим ее синтаксис:
 
 # gpg опции файл параметры
